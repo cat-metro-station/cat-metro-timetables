@@ -8,108 +8,108 @@ Dates are local to the transit city. The end date is the last included dated ser
 
 | City ID | Routes | Boarding stops | Through |
 |---|---:|---:|---|
-| aberdeen | 164 | 2,836 | 20270225 |
-| albuquerque | 32 | 1,850 | 20270227 |
-| atlanta | 101 | 8,435 | 20270227 |
+| aberdeen | 164 | 2,836 | 20270227 |
+| albuquerque | 32 | 1,850 | 20270228 |
+| atlanta | 101 | 8,435 | 20270228 |
 | austin | 69 | 2,329 | 20270109 |
-| baltimore | 123 | 5,493 | 20270227 |
-| belfast | 273 | 4,657 | 20270226 |
-| birmingham | 420 | 9,249 | 20270225 |
-| blackpool | 36 | 1,725 | 20270225 |
-| boston | 252 | 8,880 | 20270227 |
-| bournemouth | 90 | 2,679 | 20270225 |
-| brighton | 92 | 2,837 | 20270225 |
-| bristol | 132 | 3,501 | 20270225 |
+| baltimore | 123 | 5,493 | 20270228 |
+| belfast | 273 | 4,657 | 20270227 |
+| birmingham | 420 | 9,249 | 20270227 |
+| blackpool | 36 | 1,725 | 20270227 |
+| boston | 252 | 8,880 | 20270228 |
+| bournemouth | 90 | 2,679 | 20270227 |
+| brighton | 92 | 2,837 | 20270227 |
+| bristol | 132 | 3,501 | 20270227 |
 | buffalo | 58 | 3,709 | 20261205 |
-| cambridge | 59 | 1,849 | 20270225 |
-| cardiff | 104 | 2,994 | 20270225 |
+| cambridge | 59 | 1,849 | 20270227 |
+| cardiff | 104 | 2,994 | 20270227 |
 | charlotte | 62 | 2,851 | 20270131 |
-| chiba | 2 | 62 | 20270227 |
+| chiba | 2 | 62 | 20270228 |
 | chicago | 226 | 20,517 | 20270227 |
-| cincinnati | 81 | 4,436 | 20270227 |
-| cleveland | 53 | 6,144 | 20270227 |
-| coventry | 132 | 2,741 | 20270225 |
+| cincinnati | 81 | 4,436 | 20270228 |
+| cleveland | 53 | 6,144 | 20270228 |
+| coventry | 132 | 2,741 | 20270227 |
 | dallas | 93 | 7,052 | 20270226 |
 | denver | 76 | 5,071 | 20270102 |
-| derby | 89 | 3,212 | 20270225 |
-| detroit | 165 | 10,539 | 20270227 |
-| dundee | 154 | 2,419 | 20270225 |
-| edinburgh | 175 | 5,110 | 20270225 |
-| elPaso | 46 | 2,194 | 20270227 |
-| fortLauderdale | 125 | 10,530 | 20270227 |
+| derby | 89 | 3,212 | 20270227 |
+| detroit | 165 | 10,539 | 20270228 |
+| dundee | 154 | 2,419 | 20270227 |
+| edinburgh | 175 | 5,110 | 20270227 |
+| elPaso | 46 | 2,194 | 20270228 |
+| fortLauderdale | 125 | 10,530 | 20270228 |
 | fortWorth | 34 | 1,566 | 20270130 |
-| fukuoka | 35 | 966 | 20270227 |
-| glasgow | 248 | 8,194 | 20270225 |
-| hamamatsu | 88 | 1,209 | 20270227 |
-| hiroshima | 385 | 6,966 | 20270227 |
-| honolulu | 117 | 3,818 | 20270227 |
+| fukuoka | 35 | 966 | 20270228 |
+| glasgow | 248 | 8,194 | 20270227 |
+| hamamatsu | 88 | 1,209 | 20270228 |
+| hiroshima | 385 | 6,966 | 20270228 |
+| honolulu | 117 | 3,818 | 20270228 |
 | houston | 149 | 8,761 | 20270226 |
-| hull | 127 | 2,462 | 20270225 |
+| hull | 127 | 2,462 | 20270227 |
 | kansasCity | 43 | 3,202 | 20270115 |
-| kawasaki | 48 | 918 | 20270227 |
-| kitakyushu | 57 | 1,164 | 20270227 |
-| kobe | 51 | 806 | 20270227 |
-| kumamoto | 824 | 3,750 | 20270227 |
-| kyoto | 5 | 47 | 20270227 |
-| lasVegas | 39 | 3,785 | 20270227 |
-| leeds | 314 | 10,649 | 20270225 |
-| leicester | 118 | 3,472 | 20270225 |
-| liverpool | 233 | 5,215 | 20270225 |
-| london | 1,293 | 28,565 | 20270225 |
-| losAngeles | 454 | 28,538 | 20270227 |
-| manchester | 326 | 8,452 | 20270225 |
-| miami | 144 | 8,909 | 20270227 |
-| miltonKeynes | 87 | 1,689 | 20270225 |
-| milwaukee | 59 | 4,072 | 20270227 |
+| kawasaki | 48 | 918 | 20270228 |
+| kitakyushu | 57 | 1,164 | 20270228 |
+| kobe | 51 | 806 | 20270228 |
+| kumamoto | 724 | 3,750 | 20270228 |
+| kyoto | 5 | 47 | 20270228 |
+| lasVegas | 39 | 3,769 | 20270228 |
+| leeds | 314 | 10,649 | 20270227 |
+| leicester | 118 | 3,472 | 20270227 |
+| liverpool | 233 | 5,215 | 20270227 |
+| london | 1,293 | 28,565 | 20270227 |
+| losAngeles | 454 | 28,538 | 20270228 |
+| manchester | 326 | 8,452 | 20270227 |
+| miami | 144 | 8,909 | 20270228 |
+| miltonKeynes | 87 | 1,689 | 20270227 |
+| milwaukee | 59 | 4,072 | 20270228 |
 | minneapolis | 151 | 8,917 | 20270115 |
-| nagoya | 105 | 2,257 | 20270227 |
-| naha | 77 | 1,409 | 20270227 |
+| nagoya | 105 | 2,257 | 20270228 |
+| naha | 77 | 1,409 | 20270228 |
 | nashville | 38 | 1,758 | 20270201 |
-| newOrleans | 42 | 3,001 | 20270227 |
-| newYork | 875 | 28,848 | 20270227 |
-| newark | 857 | 27,856 | 20270227 |
-| newcastle | 277 | 5,657 | 20270225 |
-| niigata | 17 | 501 | 20270227 |
-| norfolk | 68 | 2,802 | 20270227 |
-| norwich | 120 | 2,837 | 20270225 |
-| nottingham | 178 | 4,653 | 20270225 |
-| okayama | 342 | 2,788 | 20270227 |
-| oklahomaCity | 48 | 1,717 | 20270227 |
-| orlando | 62 | 3,645 | 20270227 |
-| osaka | 16 | 213 | 20270227 |
-| oxford | 91 | 2,101 | 20270225 |
-| philadelphia | 177 | 14,272 | 20270227 |
+| newOrleans | 42 | 3,001 | 20270228 |
+| newYork | 874 | 28,848 | 20270228 |
+| newark | 856 | 27,856 | 20270228 |
+| newcastle | 277 | 5,657 | 20270227 |
+| niigata | 17 | 501 | 20270228 |
+| norfolk | 68 | 2,802 | 20270228 |
+| norwich | 120 | 2,837 | 20270227 |
+| nottingham | 178 | 4,653 | 20270227 |
+| okayama | 342 | 2,788 | 20270228 |
+| oklahomaCity | 48 | 1,717 | 20270228 |
+| orlando | 62 | 3,645 | 20270228 |
+| osaka | 16 | 213 | 20270228 |
+| oxford | 91 | 2,101 | 20270227 |
+| philadelphia | 177 | 14,272 | 20270228 |
 | phoenix | 107 | 7,859 | 20270124 |
-| pittsburgh | 131 | 7,685 | 20270227 |
-| plymouth | 95 | 2,362 | 20270225 |
-| portland | 134 | 7,261 | 20270227 |
-| portsmouth | 41 | 1,622 | 20270225 |
+| pittsburgh | 131 | 7,685 | 20270228 |
+| plymouth | 95 | 2,362 | 20270227 |
+| portland | 134 | 7,261 | 20270228 |
+| portsmouth | 41 | 1,622 | 20270227 |
 | providence | 77 | 4,002 | 20270115 |
-| reading | 84 | 2,242 | 20270225 |
+| reading | 84 | 2,242 | 20270227 |
 | riverside | 60 | 4,279 | 20270109 |
-| sacramento | 138 | 3,667 | 20270227 |
-| sagamihara | 11 | 89 | 20270227 |
-| saitama | 21 | 778 | 20270227 |
-| saltLakeCity | 56 | 3,840 | 20270227 |
+| sacramento | 139 | 3,668 | 20270228 |
+| sagamihara | 11 | 89 | 20270228 |
+| saitama | 19 | 706 | 20270228 |
+| saltLakeCity | 56 | 3,840 | 20270228 |
 | sanDiego | 111 | 4,803 | 20270130 |
-| sanFrancisco | 292 | 10,453 | 20270227 |
+| sanFrancisco | 292 | 10,453 | 20270228 |
 | sanJose | 63 | 3,092 | 20270110 |
-| sanJuan | 76 | 2,467 | 20270227 |
-| sapporo | 9 | 173 | 20270227 |
-| seattle | 192 | 8,514 | 20270227 |
-| sendai | 355 | 2,407 | 20270227 |
-| sheffield | 213 | 6,395 | 20270225 |
-| shizuoka | 19 | 417 | 20270227 |
-| southampton | 81 | 1,919 | 20270225 |
-| stLouis | 138 | 6,353 | 20270227 |
-| stokeOnTrent | 86 | 2,620 | 20270225 |
-| swansea | 109 | 3,375 | 20270225 |
-| tampa | 40 | 2,942 | 20270227 |
-| tokyo | 293 | 6,158 | 20270227 |
-| tucson | 59 | 2,491 | 20270227 |
-| washingtonDC | 448 | 19,572 | 20270227 |
-| yokohama | 13 | 85 | 20270227 |
-| york | 85 | 2,387 | 20270225 |
+| sanJuan | 76 | 2,467 | 20270228 |
+| sapporo | 211 | 4,293 | 20270228 |
+| seattle | 192 | 8,514 | 20270228 |
+| sendai | 355 | 2,407 | 20270228 |
+| sheffield | 213 | 6,395 | 20270227 |
+| shizuoka | 19 | 417 | 20270228 |
+| southampton | 81 | 1,919 | 20270227 |
+| stLouis | 138 | 6,353 | 20270228 |
+| stokeOnTrent | 86 | 2,620 | 20270227 |
+| swansea | 109 | 3,375 | 20270227 |
+| tampa | 77 | 6,801 | 20270228 |
+| tokyo | 293 | 6,158 | 20270228 |
+| tucson | 59 | 2,505 | 20270227 |
+| washingtonDC | 448 | 19,572 | 20270228 |
+| yokohama | 13 | 85 | 20270228 |
+| york | 85 | 2,387 | 20270227 |
 
 ## Known gaps
 
@@ -128,11 +128,10 @@ Dates are local to the transit city. The end date is the last included dated ser
 - **newark** — Broadway Bus Corporation (published feed had no current service dates at review); County of Rockland (published feed had no current service dates at review); Kaser Bus Service (published feed had no current service dates at review); Private Transportation Corporation (published feed had no current service dates at review); Suffolk County (published feed had no current service dates at review); Westchester County (published feed had no current service dates at review).
 - **riverside** — City of Corona (published feed had no current service dates at review).
 - **sacramento** — Yolo County Transportation District (published feed had no current service dates at review).
+- **saitama** — 春日部市コミュニティバス (feed unavailable during latest refresh).
 - **sakai** — No public, redistributable package verified for Nankai Bus or Kintetsu Bus in the city.
 - **sanJuan** — Municipality of Caguas (published feed had no current service dates at review); Municipality of Canovanas (published feed had no current service dates at review); Municipality of Carolina (published feed had no current service dates at review); Municipality of Catano (published feed had no current service dates at review); Municipality of Cayey (published feed had no current service dates at review); Municipality of Cidra (published feed had no current service dates at review); Municipality of Gurabo (published feed had no current service dates at review); Municipality of Juncos (published feed had no current service dates at review); Municipality of San Lorenzo (published feed had no current service dates at review); Municipality of Vega Baja (published feed had no current service dates at review).
-- **sapporo** — ［HODaP］ じょうてつ (feed unavailable during latest refresh); ［HODaP］ 北海道中央バス (feed unavailable during latest refresh); ［HODaP］ 夕鉄バス (feed unavailable during latest refresh); ［HODaP］ 当別町コミュニティ (feed unavailable during latest refresh); ［HODaP］ 札幌ばんけい (feed unavailable during latest refresh); ［HODaP］ 高速バス（北海道内） (feed unavailable during latest refresh).
 - **seattle** — Muckleshoot Indian Tribe (feed unavailable during latest refresh).
-- **tampa** — Pinellas Suncoast Transit Authority (feed unavailable during latest refresh).
 - **tokyo** — Closed or registration-restricted operator feeds are excluded; only the open operators listed under Tokyo are in the offline package.
 
 ## Source credits
@@ -728,7 +727,6 @@ Operators retain their respective rights. Raw GTFS is adapted into indexed offli
 - さいたま市 · 見沼区大砂土東地区乗合タクシーみぬま号. [Source](<https://api.gtfs-data.jp/v2/organizations/saitamacity/feeds/minumagou>). [License](<https://creativecommons.org/licenses/by/4.0/deed.ja>).
 - さいたま市 · 見沼区片柳西地区乗合タクシーカワセミ号. [Source](<https://api.gtfs-data.jp/v2/organizations/saitamacity/feeds/kawasemigou>). [License](<https://creativecommons.org/licenses/by/4.0/deed.ja>).
 - 日本中央バス株式会社. [Source](<https://api-public.odpt.org/api/v4/files/odpt/NipponChuoBus/Maebashi_Area.zip>). [License](<https://creativecommons.org/licenses/by/4.0/>).
-- 春日部市コミュニティバス. [Source](<https://opendata.pref.saitama.lg.jp/resource_download/6515>). [License](<https://creativecommons.org/licenses/by/4.0/>).
 
 ### saltLakeCity
 
@@ -771,6 +769,12 @@ Operators retain their respective rights. Raw GTFS is adapted into indexed offli
 - 北海道北見バス. [Source](<https://drive.google.com/uc>). [License](<https://creativecommons.org/licenses/by/4.0/>).
 - 根室交通株式会社 · 根室交通株式会社. [Source](<https://api.gtfs-data.jp/v2/organizations/nemurokotsu/feeds/nemurobus>). [License](<https://creativecommons.org/publicdomain/zero/1.0/deed.ja>).
 - 石狩湾新港地域公共交通サービス推進協議会 · 石狩市AIデマンド交通「いつモ」. [Source](<https://api.gtfs-data.jp/v2/organizations/ishikariwanshinko/feeds/on-demandtransit_itsumo>). [License](<https://creativecommons.org/publicdomain/zero/1.0/deed.ja>).
+- ［HODaP］ じょうてつ. [Source](<https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/fef98fef-6fe2-472f-bde3-9d4f0a509a4a/download/joutetsu.zip>). [License](<https://creativecommons.org/licenses/by/4.0/>).
+- ［HODaP］ 北海道中央バス. [Source](<https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/dbadfccc-670e-49b9-be77-c3f346ee3160/download/hokkaido_chuo.zip>). [License](<https://creativecommons.org/licenses/by/4.0/>).
+- ［HODaP］ 夕鉄バス. [Source](<https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/594c9dd3-d356-4445-98e2-c480d49c9d65/download/yutetsu_bus.zip>). [License](<https://creativecommons.org/licenses/by/4.0/>).
+- ［HODaP］ 当別町コミュニティ. [Source](<https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/a3603010-da90-4228-8095-a42a31adf855/download/tobetsucho_com.zip>). [License](<https://creativecommons.org/licenses/by/4.0/>).
+- ［HODaP］ 札幌ばんけい. [Source](<https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/889906b8-eb1a-41c3-a7b3-75cd69aa891f/download/bankei_bus.zip>). [License](<https://creativecommons.org/licenses/by/4.0/>).
+- ［HODaP］ 高速バス（北海道内）. [Source](<https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/ccfd2358-c804-4cfe-b4fe-278c3f035c64/download/hokkaido-express_bus.zip>). [License](<https://creativecommons.org/licenses/by/4.0/>).
 
 ### seattle
 
@@ -821,6 +825,7 @@ Operators retain their respective rights. Raw GTFS is adapted into indexed offli
 
 - Hillsborough Area Regional Transit Authority. [Source](<https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22>). [License](<https://www.bts.gov/national-transit-map>).
 - Pasco County Board of County Commissioners. [Source](<https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22>). [License](<https://www.bts.gov/national-transit-map>).
+- Pinellas Suncoast Transit Authority. [Source](<https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22>). [License](<https://www.bts.gov/national-transit-map>).
 
 ### tokyo
 
