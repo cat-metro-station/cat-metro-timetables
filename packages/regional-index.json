@@ -1,9 +1,9 @@
 {
   "cities": {
     "aberdeen": {
-      "sha256": "e41e6dcb8e86cd479b25b91589e010bbe0691ba76486832ffa578626eb73ecda",
-      "sourceDate": "2026-11-20",
-      "validThrough": 20261224
+      "sha256": "fd3ed89e09b94098dc7026f657b4c527c83c86c62987f7fca89c458b1a79d036",
+      "sourceDate": "2026-11-27",
+      "validThrough": 20261226
     },
     "albuquerque": {
       "sha256": "e1bc7d5186e764c3ee0ac4913b719cc488f48251159c497ef443d1ddaf96348d",
@@ -26,8 +26,8 @@
       "validThrough": 20271225
     },
     "belfast": {
-      "sha256": "4c92744af013d2882036eaff19d016286c141a26320416d1c481eaa7e9abf138",
-      "sourceDate": "2026-11-27",
+      "sha256": "d2318808a5cf105b9d2cd19f4638b2a67653c811a4cc563cddbed5a8311d35f1",
+      "sourceDate": "2026-11-28",
       "validThrough": 20261212
     },
     "birmingham": {
@@ -51,9 +51,9 @@
       "validThrough": 20261224
     },
     "brighton": {
-      "sha256": "0e6d5d230f43cd02880ed75190b71fb5057b4c38e7aa04420d964e091eafc83b",
-      "sourceDate": "2026-11-20",
-      "validThrough": 20261224
+      "sha256": "58fe18bb380aeed763e8d60fd48c9cbfa111e4f1eaa14a4d61d22e6e48cdbf9b",
+      "sourceDate": "2026-11-27",
+      "validThrough": 20261226
     },
     "bristol": {
       "sha256": "0b0a788fd9f9728404f4926bf5d7d84a1201a43dec2fcfe15176633f5e1981c0",
@@ -91,9 +91,9 @@
       "validThrough": 20261205
     },
     "cleveland": {
-      "sha256": "ce79138438f089453c4677c06a74077027ba66c9df9ee7ae1b13c3dda65c8d71",
-      "sourceDate": "2026-09-14",
-      "validThrough": 20261205
+      "sha256": "e3cf8ce95b8762e809acc92ba7f00f10e46122c5dd064a24b8c7a210d5f1ea44",
+      "sourceDate": "2026-11-20",
+      "validThrough": 20270313
     },
     "coventry": {
       "sha256": "0f654bff5a79391856d6cdceff2cdf995c322668c205e41c55294646a872f153",
@@ -171,9 +171,9 @@
       "validThrough": 20270102
     },
     "lasVegas": {
-      "sha256": "70615b3ed2ba141458252428fcc6514b86ed04adefe9e3b04da456787944f2f8",
-      "sourceDate": "2026-11-28",
-      "validThrough": 20270109
+      "sha256": "2b14bc86c8997216e3be187a63c180f3b5e6a190317eb0a5720cc6509d6fb41c",
+      "sourceDate": "2026-11-29",
+      "validThrough": 20270110
     },
     "leeds": {
       "sha256": "5db47437ae0196be976bdcba4dd56b3d4cc94c5929ca8b2cba2ef11bd23eeb96",
@@ -186,9 +186,9 @@
       "validThrough": 20261224
     },
     "liverpool": {
-      "sha256": "f2749e4af2361e902af0fdea5f800137b06dba7ce959b6e63c3e8fc96c807270",
-      "sourceDate": "2026-11-20",
-      "validThrough": 20261224
+      "sha256": "789526cfc77a9a69c96e1578c80ba7c414d9a35f7ebaacba4811ec786a900ffd",
+      "sourceDate": "2026-11-27",
+      "validThrough": 20261226
     },
     "manchester": {
       "sha256": "fc5d58de62a5efd8d9a725df88b5ab2b0cdcfcc46ad46a53f451e61466164036",
@@ -261,9 +261,9 @@
       "validThrough": 20261231
     },
     "oxford": {
-      "sha256": "d14a6101fa77e7b3afe5fa0253e7866b4aea5e14091ff09db246d993e5d50d88",
-      "sourceDate": "2026-11-20",
-      "validThrough": 20261224
+      "sha256": "b0f89b71c5b9ecded263186abc229cf485a8ff8afa9e80eb629545f94500633e",
+      "sourceDate": "2026-11-27",
+      "validThrough": 20261226
     },
     "philadelphia": {
       "sha256": "0e349015868200141df6730b65f4d39d7a37c46e09ee9d079372380938177b6c",
@@ -286,7 +286,7 @@
       "validThrough": 20261224
     },
     "portland": {
-      "sha256": "26c144352087a8c74f4d86e4a5357abb41a73ee5d3ed8efc9d4c5dade43977ad",
+      "sha256": "436fa3d9f4158b697a4a2ab9cc78ccb29c89bf0c1e83415c708bdfb0626ddb9c",
       "sourceDate": "2026-11-18",
       "validThrough": 20270227
     },
@@ -376,9 +376,9 @@
       "validThrough": 20270102
     },
     "tucson": {
-      "sha256": "6dfeb3302de5d857bfdbfdc3363517bec8a603195966565b10d3f389571fad9a",
-      "sourceDate": "2026-07-23",
-      "validThrough": 20261128
+      "sha256": "059ac9243e7283d718a26708efabce3ff447ac27c6e00801329bc4af5a152a48",
+      "sourceDate": "2026-11-11",
+      "validThrough": 20270213
     },
     "washingtonDC": {
       "sha256": "c676d393dfdd539ba99dbfa0d87baba9d12b4ce0c1b61c097c3051ae5e6c247f",
