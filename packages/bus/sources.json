@@ -2463,6 +2463,12 @@
       "license": "https://www.bts.gov/national-transit-map",
       "operator": "Snohomish County Public Transportation Benefit Area Corporation",
       "source": "https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22"
+    },
+    {
+      "id": "us-4fd014cb0dd737f",
+      "license": "https://www.bts.gov/national-transit-map",
+      "operator": "Muckleshoot Indian Tribe",
+      "source": "https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22"
     }
   ],
   "sendai": [
