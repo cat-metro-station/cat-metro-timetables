@@ -2589,12 +2589,6 @@
   ],
   "tampa": [
     {
-      "id": "us-2158efd24e44a7d",
-      "license": "https://www.bts.gov/national-transit-map",
-      "operator": "Pinellas Suncoast Transit Authority",
-      "source": "https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22"
-    },
-    {
       "id": "us-69bd21024bbdf90",
       "license": "https://www.bts.gov/national-transit-map",
       "operator": "Hillsborough Area Regional Transit Authority",
