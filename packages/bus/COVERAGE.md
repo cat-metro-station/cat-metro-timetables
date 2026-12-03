@@ -8,108 +8,108 @@ Dates are local to the transit city. The end date is the last included dated ser
 
 | City ID | Routes | Boarding stops | Through |
 |---|---:|---:|---|
-| aberdeen | 164 | 2,836 | 20270301 |
-| albuquerque | 32 | 1,850 | 20270302 |
-| atlanta | 101 | 8,435 | 20270302 |
+| aberdeen | 164 | 2,836 | 20270303 |
+| albuquerque | 32 | 1,850 | 20270304 |
+| atlanta | 101 | 8,435 | 20270304 |
 | austin | 69 | 2,329 | 20270109 |
-| baltimore | 123 | 5,493 | 20270302 |
-| belfast | 273 | 4,657 | 20270301 |
-| birmingham | 420 | 9,249 | 20270301 |
-| blackpool | 36 | 1,725 | 20270301 |
-| boston | 252 | 8,883 | 20270302 |
-| bournemouth | 90 | 2,679 | 20270301 |
-| brighton | 92 | 2,837 | 20270301 |
-| bristol | 132 | 3,501 | 20270301 |
+| baltimore | 123 | 5,493 | 20270304 |
+| belfast | 273 | 4,657 | 20270303 |
+| birmingham | 420 | 9,249 | 20270303 |
+| blackpool | 36 | 1,725 | 20270303 |
+| boston | 252 | 8,883 | 20270304 |
+| bournemouth | 90 | 2,679 | 20270303 |
+| brighton | 92 | 2,837 | 20270303 |
+| bristol | 132 | 3,501 | 20270303 |
 | buffalo | 54 | 3,708 | 20261205 |
-| cambridge | 59 | 1,849 | 20270301 |
-| cardiff | 104 | 2,994 | 20270301 |
+| cambridge | 59 | 1,849 | 20270303 |
+| cardiff | 104 | 2,994 | 20270303 |
 | charlotte | 62 | 2,851 | 20270131 |
-| chiba | 2 | 62 | 20270302 |
-| chicago | 226 | 20,517 | 20270302 |
-| cincinnati | 81 | 4,436 | 20270302 |
-| cleveland | 53 | 6,144 | 20270302 |
-| coventry | 132 | 2,741 | 20270301 |
-| dallas | 93 | 7,055 | 20270302 |
+| chiba | 2 | 62 | 20270304 |
+| chicago | 226 | 20,516 | 20270304 |
+| cincinnati | 81 | 4,436 | 20270304 |
+| cleveland | 53 | 6,144 | 20270304 |
+| coventry | 132 | 2,741 | 20270303 |
+| dallas | 93 | 7,055 | 20270304 |
 | denver | 76 | 5,071 | 20270102 |
-| derby | 89 | 3,212 | 20270301 |
-| detroit | 165 | 10,539 | 20270302 |
-| dundee | 154 | 2,419 | 20270301 |
-| edinburgh | 175 | 5,110 | 20270301 |
-| elPaso | 46 | 2,194 | 20270302 |
-| fortLauderdale | 125 | 10,530 | 20270302 |
+| derby | 89 | 3,212 | 20270303 |
+| detroit | 165 | 10,539 | 20270304 |
+| dundee | 154 | 2,419 | 20270303 |
+| edinburgh | 175 | 5,110 | 20270303 |
+| elPaso | 46 | 2,194 | 20270304 |
+| fortLauderdale | 125 | 10,530 | 20270304 |
 | fortWorth | 34 | 1,566 | 20270130 |
-| fukuoka | 35 | 966 | 20270302 |
-| glasgow | 248 | 8,194 | 20270301 |
-| hamamatsu | 88 | 1,209 | 20270302 |
-| hiroshima | 382 | 6,971 | 20270302 |
-| honolulu | 117 | 3,818 | 20270302 |
-| houston | 149 | 8,761 | 20270302 |
-| hull | 127 | 2,462 | 20270301 |
+| fukuoka | 35 | 966 | 20270304 |
+| glasgow | 248 | 8,194 | 20270303 |
+| hamamatsu | 88 | 1,209 | 20270304 |
+| hiroshima | 382 | 6,971 | 20270304 |
+| honolulu | 117 | 3,818 | 20270304 |
+| houston | 149 | 8,761 | 20270304 |
+| hull | 127 | 2,462 | 20270303 |
 | kansasCity | 43 | 3,202 | 20270115 |
-| kawasaki | 48 | 918 | 20270302 |
-| kitakyushu | 57 | 1,164 | 20270302 |
-| kobe | 51 | 806 | 20270302 |
-| kumamoto | 584 | 3,750 | 20270302 |
-| kyoto | 5 | 47 | 20270302 |
-| lasVegas | 39 | 3,769 | 20270302 |
-| leeds | 314 | 10,649 | 20270301 |
-| leicester | 118 | 3,472 | 20270301 |
-| liverpool | 233 | 5,215 | 20270301 |
-| london | 1,293 | 28,565 | 20270301 |
-| losAngeles | 454 | 28,538 | 20270302 |
-| manchester | 326 | 8,452 | 20270301 |
-| miami | 144 | 8,909 | 20270302 |
-| miltonKeynes | 87 | 1,689 | 20270301 |
-| milwaukee | 59 | 4,072 | 20270302 |
+| kawasaki | 48 | 918 | 20270304 |
+| kitakyushu | 56 | 1,148 | 20270304 |
+| kobe | 51 | 806 | 20270304 |
+| kumamoto | 584 | 3,750 | 20270304 |
+| kyoto | 5 | 47 | 20270304 |
+| lasVegas | 39 | 3,769 | 20270304 |
+| leeds | 314 | 10,649 | 20270303 |
+| leicester | 118 | 3,472 | 20270303 |
+| liverpool | 233 | 5,215 | 20270303 |
+| london | 1,293 | 28,565 | 20270303 |
+| losAngeles | 454 | 28,539 | 20270304 |
+| manchester | 326 | 8,452 | 20270303 |
+| miami | 144 | 8,909 | 20270304 |
+| miltonKeynes | 87 | 1,689 | 20270303 |
+| milwaukee | 59 | 4,072 | 20270304 |
 | minneapolis | 151 | 8,917 | 20270115 |
-| nagoya | 105 | 2,256 | 20270302 |
-| naha | 77 | 1,409 | 20270302 |
+| nagoya | 105 | 2,256 | 20270304 |
+| naha | 77 | 1,410 | 20270304 |
 | nashville | 38 | 1,758 | 20270201 |
-| newOrleans | 42 | 3,001 | 20270302 |
-| newYork | 874 | 28,847 | 20270302 |
-| newark | 856 | 27,855 | 20270302 |
-| newcastle | 277 | 5,657 | 20270301 |
-| niigata | 17 | 501 | 20270302 |
-| norfolk | 68 | 2,802 | 20270302 |
-| norwich | 120 | 2,837 | 20270301 |
-| nottingham | 178 | 4,653 | 20270301 |
-| okayama | 325 | 2,771 | 20270302 |
-| oklahomaCity | 48 | 1,717 | 20270302 |
-| orlando | 62 | 3,645 | 20270302 |
-| osaka | 16 | 212 | 20270302 |
-| oxford | 91 | 2,101 | 20270301 |
-| philadelphia | 177 | 14,272 | 20270302 |
+| newOrleans | 42 | 3,001 | 20270304 |
+| newYork | 853 | 28,868 | 20270304 |
+| newark | 834 | 27,865 | 20270304 |
+| newcastle | 277 | 5,657 | 20270303 |
+| niigata | 17 | 501 | 20270304 |
+| norfolk | 68 | 2,802 | 20270304 |
+| norwich | 120 | 2,837 | 20270303 |
+| nottingham | 178 | 4,653 | 20270303 |
+| okayama | 325 | 2,771 | 20270304 |
+| oklahomaCity | 48 | 1,717 | 20270304 |
+| orlando | 62 | 3,645 | 20270304 |
+| osaka | 16 | 212 | 20270304 |
+| oxford | 91 | 2,101 | 20270303 |
+| philadelphia | 177 | 14,272 | 20270304 |
 | phoenix | 107 | 7,859 | 20270124 |
-| pittsburgh | 131 | 7,685 | 20270302 |
-| plymouth | 95 | 2,362 | 20270301 |
-| portland | 134 | 7,255 | 20270302 |
-| portsmouth | 41 | 1,622 | 20270301 |
+| pittsburgh | 131 | 7,685 | 20270304 |
+| plymouth | 95 | 2,362 | 20270303 |
+| portland | 134 | 7,240 | 20270304 |
+| portsmouth | 41 | 1,622 | 20270303 |
 | providence | 75 | 3,998 | 20270115 |
-| reading | 84 | 2,242 | 20270301 |
+| reading | 84 | 2,242 | 20270303 |
 | riverside | 60 | 4,279 | 20270109 |
-| sacramento | 138 | 3,668 | 20270302 |
-| sagamihara | 11 | 89 | 20270302 |
-| saitama | 19 | 706 | 20270302 |
-| saltLakeCity | 56 | 3,840 | 20270302 |
+| sacramento | 139 | 3,669 | 20270304 |
+| sagamihara | 11 | 89 | 20270304 |
+| saitama | 19 | 706 | 20270304 |
+| saltLakeCity | 56 | 3,840 | 20270304 |
 | sanDiego | 111 | 4,803 | 20270130 |
-| sanFrancisco | 292 | 10,453 | 20270302 |
+| sanFrancisco | 292 | 10,453 | 20270304 |
 | sanJose | 63 | 3,092 | 20270110 |
-| sanJuan | 76 | 2,467 | 20270302 |
-| sapporo | 211 | 4,293 | 20270302 |
-| seattle | 193 | 8,559 | 20270302 |
-| sendai | 354 | 2,404 | 20270302 |
-| sheffield | 213 | 6,395 | 20270301 |
-| shizuoka | 19 | 417 | 20270302 |
-| southampton | 81 | 1,919 | 20270301 |
+| sanJuan | 76 | 2,467 | 20270304 |
+| sapporo | 213 | 4,304 | 20270304 |
+| seattle | 193 | 8,559 | 20270304 |
+| sendai | 354 | 2,404 | 20270304 |
+| sheffield | 213 | 6,395 | 20270303 |
+| shizuoka | 19 | 417 | 20270304 |
+| southampton | 81 | 1,919 | 20270303 |
 | stLouis | 81 | 6,348 | 20270228 |
-| stokeOnTrent | 86 | 2,620 | 20270301 |
-| swansea | 109 | 3,375 | 20270301 |
-| tampa | 40 | 2,942 | 20270302 |
-| tokyo | 293 | 6,158 | 20270302 |
-| tucson | 59 | 2,505 | 20270302 |
-| washingtonDC | 448 | 19,572 | 20270302 |
-| yokohama | 13 | 85 | 20270302 |
-| york | 85 | 2,387 | 20270301 |
+| stokeOnTrent | 86 | 2,620 | 20270303 |
+| swansea | 109 | 3,375 | 20270303 |
+| tampa | 77 | 6,801 | 20270304 |
+| tokyo | 293 | 6,158 | 20270304 |
+| tucson | 59 | 2,505 | 20270304 |
+| washingtonDC | 448 | 19,572 | 20270304 |
+| yokohama | 13 | 85 | 20270304 |
+| york | 85 | 2,387 | 20270303 |
 
 ## Known gaps
 
@@ -131,7 +131,6 @@ Dates are local to the transit city. The end date is the last included dated ser
 - **saitama** — 春日部市コミュニティバス (feed unavailable during latest refresh).
 - **sakai** — No public, redistributable package verified for Nankai Bus or Kintetsu Bus in the city.
 - **sanJuan** — Municipality of Caguas (published feed had no current service dates at review); Municipality of Canovanas (published feed had no current service dates at review); Municipality of Carolina (published feed had no current service dates at review); Municipality of Catano (published feed had no current service dates at review); Municipality of Cayey (published feed had no current service dates at review); Municipality of Cidra (published feed had no current service dates at review); Municipality of Gurabo (published feed had no current service dates at review); Municipality of Juncos (published feed had no current service dates at review); Municipality of San Lorenzo (published feed had no current service dates at review); Municipality of Vega Baja (published feed had no current service dates at review).
-- **tampa** — Pinellas Suncoast Transit Authority (feed unavailable during latest refresh).
 - **tokyo** — Closed or registration-restricted operator feeds are excluded; only the open operators listed under Tokyo are in the offline package.
 
 ## Source credits
@@ -371,7 +370,6 @@ Operators retain their respective rights. Raw GTFS is adapted into indexed offli
 - 北九州市 · 八幡東区田代・河内地区. [Source](<https://api.gtfs-data.jp/v2/organizations/kitakyushucity/feeds/tashiro-kawachi>). [License](<https://creativecommons.org/licenses/by/4.0/deed.ja>).
 - 北九州市 · 八幡西区木屋瀬・楠橋・星ヶ丘地区. [Source](<https://api.gtfs-data.jp/v2/organizations/kitakyushucity/feeds/koyanose-kusubashi-hoshigaoka>). [License](<https://creativecommons.org/licenses/by/4.0/deed.ja>).
 - 北九州市 · 小倉南区合馬・道原地区. [Source](<https://api.gtfs-data.jp/v2/organizations/kitakyushucity/feeds/oma-dobaru>). [License](<https://creativecommons.org/licenses/by/4.0/deed.ja>).
-- 北九州市 · 小倉南区平尾台地区. [Source](<https://api.gtfs-data.jp/v2/organizations/kitakyushucity/feeds/hiraodai>). [License](<https://creativecommons.org/licenses/by/4.0/deed.ja>).
 - 北九州市 · 小倉南区東谷地区. [Source](<https://api.gtfs-data.jp/v2/organizations/kitakyushucity/feeds/higashitani>). [License](<https://creativecommons.org/licenses/by/4.0/deed.ja>).
 - 北九州市 · 門司区恒見・喜多久地区. [Source](<https://api.gtfs-data.jp/v2/organizations/kitakyushucity/feeds/tsunemi-kitaku>). [License](<https://creativecommons.org/licenses/by/4.0/deed.ja>).
 - 太陽交通株式会社 · 太陽交通株式会社. [Source](<https://api.gtfs-data.jp/v2/organizations/taiyo-koutu/feeds/taiyo-koutu>). [License](<https://creativecommons.org/licenses/by/4.0/deed.ja>).
@@ -546,6 +544,7 @@ Operators retain their respective rights. Raw GTFS is adapted into indexed offli
 - Adirondack Transit Lines, Inc.. [Source](<https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22>). [License](<https://www.bts.gov/national-transit-map>).
 - City of Long Beach. [Source](<https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22>). [License](<https://www.bts.gov/national-transit-map>).
 - County of Nassau. [Source](<https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22>). [License](<https://www.bts.gov/national-transit-map>).
+- County of Rockland. [Source](<https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22>). [License](<https://www.bts.gov/national-transit-map>).
 - Lakeland Bus Lines, Inc.. [Source](<https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22>). [License](<https://www.bts.gov/national-transit-map>).
 - MTA Bus Company. [Source](<https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22>). [License](<https://www.bts.gov/national-transit-map>).
 - MTA New York City Transit. [Source](<https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22>). [License](<https://www.bts.gov/national-transit-map>).
@@ -564,6 +563,7 @@ Operators retain their respective rights. Raw GTFS is adapted into indexed offli
 - Academy Lines, Inc.. [Source](<https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22>). [License](<https://www.bts.gov/national-transit-map>).
 - Adirondack Transit Lines, Inc.. [Source](<https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22>). [License](<https://www.bts.gov/national-transit-map>).
 - County of Nassau. [Source](<https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22>). [License](<https://www.bts.gov/national-transit-map>).
+- County of Rockland. [Source](<https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22>). [License](<https://www.bts.gov/national-transit-map>).
 - Lakeland Bus Lines, Inc.. [Source](<https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22>). [License](<https://www.bts.gov/national-transit-map>).
 - MTA Bus Company. [Source](<https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22>). [License](<https://www.bts.gov/national-transit-map>).
 - MTA New York City Transit. [Source](<https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22>). [License](<https://www.bts.gov/national-transit-map>).
@@ -826,6 +826,7 @@ Operators retain their respective rights. Raw GTFS is adapted into indexed offli
 
 - Hillsborough Area Regional Transit Authority. [Source](<https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22>). [License](<https://www.bts.gov/national-transit-map>).
 - Pasco County Board of County Commissioners. [Source](<https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22>). [License](<https://www.bts.gov/national-transit-map>).
+- Pinellas Suncoast Transit Authority. [Source](<https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22>). [License](<https://www.bts.gov/national-transit-map>).
 
 ### tokyo
 

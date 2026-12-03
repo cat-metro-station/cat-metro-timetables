@@ -791,12 +791,6 @@
       "source": "https://api.gtfs-data.jp/v2/organizations/kitakyushucity/feeds/edamitsu"
     },
     {
-      "id": "jp-7b95d9611e3927f606",
-      "license": "https://creativecommons.org/licenses/by/4.0/deed.ja",
-      "operator": "北九州市 · 小倉南区平尾台地区",
-      "source": "https://api.gtfs-data.jp/v2/organizations/kitakyushucity/feeds/hiraodai"
-    },
-    {
       "id": "jp-e7b0497af463468c6b",
       "license": "https://creativecommons.org/licenses/by/4.0/deed.ja",
       "operator": "北九州市 · 八幡東区田代・河内地区",
@@ -1537,6 +1531,12 @@
       "source": "https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22"
     },
     {
+      "id": "us-11647e5cc6a6fb0",
+      "license": "https://www.bts.gov/national-transit-map",
+      "operator": "County of Rockland",
+      "source": "https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22"
+    },
+    {
       "id": "us-18bb41658120ab6",
       "license": "https://www.bts.gov/national-transit-map",
       "operator": "Academy Lines, Inc.",
@@ -1626,6 +1626,12 @@
       "id": "us-6b73947bda50a78",
       "license": "https://www.bts.gov/national-transit-map",
       "operator": "New Jersey Transit Corporation",
+      "source": "https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22"
+    },
+    {
+      "id": "us-11647e5cc6a6fb0",
+      "license": "https://www.bts.gov/national-transit-map",
+      "operator": "County of Rockland",
       "source": "https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22"
     },
     {
@@ -2588,6 +2594,12 @@
     }
   ],
   "tampa": [
+    {
+      "id": "us-2158efd24e44a7d",
+      "license": "https://www.bts.gov/national-transit-map",
+      "operator": "Pinellas Suncoast Transit Authority",
+      "source": "https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22"
+    },
     {
       "id": "us-69bd21024bbdf90",
       "license": "https://www.bts.gov/national-transit-map",
