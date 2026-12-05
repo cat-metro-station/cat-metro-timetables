@@ -75,12 +75,6 @@
       "source": "https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22"
     },
     {
-      "id": "us-4f153d418465af0",
-      "license": "https://www.bts.gov/national-transit-map",
-      "operator": "Anne Arundel County",
-      "source": "https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22"
-    },
-    {
       "id": "us-086d0ff54e749f5",
       "license": "https://www.bts.gov/national-transit-map",
       "operator": "Baltimore County Department of Public Works Transportation",
@@ -1148,12 +1142,6 @@
       "id": "us-90657a7012ad6fa",
       "license": "https://www.bts.gov/national-transit-map",
       "operator": "Palos Verdes Peninsula Transit Authority",
-      "source": "https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22"
-    },
-    {
-      "id": "us-73f9ca921a9f290",
-      "license": "https://www.bts.gov/national-transit-map",
-      "operator": "City of West Covina",
       "source": "https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22"
     },
     {

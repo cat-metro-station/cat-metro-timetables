@@ -8,108 +8,108 @@ Dates are local to the transit city. The end date is the last included dated ser
 
 | City ID | Routes | Boarding stops | Through |
 |---|---:|---:|---|
-| aberdeen | 164 | 2,836 | 20270304 |
-| albuquerque | 32 | 1,850 | 20270305 |
-| atlanta | 101 | 8,435 | 20270305 |
+| aberdeen | 164 | 2,836 | 20270305 |
+| albuquerque | 32 | 1,850 | 20270306 |
+| atlanta | 101 | 8,435 | 20270306 |
 | austin | 69 | 2,329 | 20270109 |
-| baltimore | 123 | 5,493 | 20270305 |
-| belfast | 274 | 4,658 | 20270304 |
-| birmingham | 420 | 9,249 | 20270304 |
-| blackpool | 36 | 1,725 | 20270304 |
-| boston | 252 | 8,904 | 20270305 |
-| bournemouth | 90 | 2,679 | 20270304 |
-| brighton | 92 | 2,837 | 20270304 |
-| bristol | 132 | 3,501 | 20270304 |
-| buffalo | 54 | 3,708 | 20261205 |
-| cambridge | 59 | 1,849 | 20270304 |
-| cardiff | 104 | 2,994 | 20270304 |
+| baltimore | 114 | 5,188 | 20270306 |
+| belfast | 264 | 4,589 | 20270305 |
+| birmingham | 420 | 9,249 | 20270305 |
+| blackpool | 36 | 1,725 | 20270305 |
+| boston | 252 | 8,904 | 20270306 |
+| bournemouth | 90 | 2,679 | 20270305 |
+| brighton | 92 | 2,837 | 20270305 |
+| bristol | 132 | 3,501 | 20270305 |
+| buffalo | 54 | 3,626 | 20270227 |
+| cambridge | 59 | 1,849 | 20270305 |
+| cardiff | 104 | 2,994 | 20270305 |
 | charlotte | 62 | 2,851 | 20270131 |
-| chiba | 2 | 62 | 20270305 |
-| chicago | 226 | 20,516 | 20270305 |
-| cincinnati | 81 | 4,436 | 20270305 |
-| cleveland | 53 | 6,144 | 20270305 |
-| coventry | 132 | 2,741 | 20270304 |
-| dallas | 93 | 7,055 | 20270305 |
+| chiba | 2 | 62 | 20270306 |
+| chicago | 226 | 20,516 | 20270306 |
+| cincinnati | 81 | 4,436 | 20270306 |
+| cleveland | 53 | 6,144 | 20270306 |
+| coventry | 132 | 2,741 | 20270305 |
+| dallas | 93 | 7,051 | 20270305 |
 | denver | 76 | 5,071 | 20270102 |
-| derby | 89 | 3,212 | 20270304 |
-| detroit | 165 | 10,539 | 20270305 |
-| dundee | 154 | 2,419 | 20270304 |
-| edinburgh | 175 | 5,110 | 20270304 |
-| elPaso | 46 | 2,194 | 20270305 |
-| fortLauderdale | 125 | 10,530 | 20270305 |
+| derby | 89 | 3,212 | 20270305 |
+| detroit | 165 | 10,539 | 20270306 |
+| dundee | 154 | 2,419 | 20270305 |
+| edinburgh | 175 | 5,110 | 20270305 |
+| elPaso | 46 | 2,194 | 20270306 |
+| fortLauderdale | 125 | 10,530 | 20270306 |
 | fortWorth | 34 | 1,566 | 20270130 |
-| fukuoka | 35 | 966 | 20270305 |
-| glasgow | 248 | 8,194 | 20270304 |
-| hamamatsu | 88 | 1,209 | 20270305 |
-| hiroshima | 382 | 6,971 | 20270305 |
-| honolulu | 117 | 3,818 | 20270305 |
+| fukuoka | 35 | 966 | 20270306 |
+| glasgow | 248 | 8,194 | 20270305 |
+| hamamatsu | 88 | 1,209 | 20270306 |
+| hiroshima | 382 | 6,971 | 20270306 |
+| honolulu | 117 | 3,818 | 20270306 |
 | houston | 149 | 8,761 | 20270305 |
-| hull | 127 | 2,462 | 20270304 |
+| hull | 127 | 2,462 | 20270305 |
 | kansasCity | 43 | 3,202 | 20270115 |
-| kawasaki | 48 | 918 | 20270305 |
-| kitakyushu | 56 | 1,148 | 20270305 |
-| kobe | 51 | 806 | 20270305 |
-| kumamoto | 719 | 3,750 | 20270305 |
-| kyoto | 5 | 47 | 20270305 |
-| lasVegas | 39 | 3,769 | 20270305 |
-| leeds | 314 | 10,649 | 20270304 |
-| leicester | 118 | 3,472 | 20270304 |
-| liverpool | 233 | 5,215 | 20270304 |
-| london | 1,293 | 28,565 | 20270304 |
-| losAngeles | 454 | 28,539 | 20270305 |
-| manchester | 326 | 8,452 | 20270304 |
-| miami | 144 | 8,909 | 20270305 |
-| miltonKeynes | 87 | 1,689 | 20270304 |
-| milwaukee | 59 | 4,072 | 20270305 |
-| minneapolis | 151 | 8,917 | 20270115 |
-| nagoya | 105 | 2,256 | 20270305 |
-| naha | 77 | 1,410 | 20270305 |
+| kawasaki | 48 | 918 | 20270306 |
+| kitakyushu | 56 | 1,148 | 20270306 |
+| kobe | 51 | 806 | 20270306 |
+| kumamoto | 719 | 3,750 | 20270306 |
+| kyoto | 5 | 47 | 20270306 |
+| lasVegas | 39 | 3,769 | 20270306 |
+| leeds | 314 | 10,649 | 20270305 |
+| leicester | 118 | 3,472 | 20270305 |
+| liverpool | 233 | 5,215 | 20270305 |
+| london | 1,293 | 28,565 | 20270305 |
+| losAngeles | 453 | 28,495 | 20270306 |
+| manchester | 326 | 8,452 | 20270305 |
+| miami | 144 | 8,909 | 20270306 |
+| miltonKeynes | 87 | 1,689 | 20270305 |
+| milwaukee | 59 | 4,072 | 20270306 |
+| minneapolis | 151 | 8,873 | 20270122 |
+| nagoya | 105 | 2,256 | 20270306 |
+| naha | 77 | 1,410 | 20270306 |
 | nashville | 38 | 1,758 | 20270201 |
-| newOrleans | 42 | 3,001 | 20270305 |
-| newYork | 853 | 28,868 | 20270305 |
-| newark | 834 | 27,865 | 20270305 |
-| newcastle | 277 | 5,657 | 20270304 |
-| niigata | 17 | 501 | 20270305 |
-| norfolk | 68 | 2,802 | 20270305 |
-| norwich | 120 | 2,837 | 20270304 |
-| nottingham | 178 | 4,653 | 20270304 |
-| okayama | 325 | 2,771 | 20270305 |
-| oklahomaCity | 48 | 1,717 | 20270305 |
-| orlando | 62 | 3,645 | 20270305 |
-| osaka | 16 | 212 | 20270305 |
-| oxford | 91 | 2,101 | 20270304 |
-| philadelphia | 177 | 14,272 | 20270305 |
+| newOrleans | 42 | 3,001 | 20270306 |
+| newYork | 853 | 28,868 | 20270306 |
+| newark | 834 | 27,865 | 20270306 |
+| newcastle | 277 | 5,657 | 20270305 |
+| niigata | 17 | 501 | 20270306 |
+| norfolk | 68 | 2,802 | 20270306 |
+| norwich | 120 | 2,837 | 20270305 |
+| nottingham | 178 | 4,653 | 20270305 |
+| okayama | 325 | 2,771 | 20270306 |
+| oklahomaCity | 47 | 1,703 | 20270306 |
+| orlando | 62 | 3,645 | 20270306 |
+| osaka | 16 | 212 | 20270306 |
+| oxford | 91 | 2,101 | 20270305 |
+| philadelphia | 177 | 14,272 | 20270306 |
 | phoenix | 107 | 7,859 | 20270124 |
-| pittsburgh | 131 | 7,685 | 20270305 |
-| plymouth | 95 | 2,362 | 20270304 |
-| portland | 134 | 7,242 | 20270305 |
-| portsmouth | 41 | 1,622 | 20270304 |
-| providence | 75 | 3,998 | 20270305 |
-| reading | 84 | 2,242 | 20270304 |
+| pittsburgh | 131 | 7,685 | 20270306 |
+| plymouth | 95 | 2,362 | 20270305 |
+| portland | 134 | 7,242 | 20270306 |
+| portsmouth | 41 | 1,622 | 20270305 |
+| providence | 75 | 3,998 | 20270306 |
+| reading | 84 | 2,242 | 20270305 |
 | riverside | 60 | 4,279 | 20270109 |
-| sacramento | 139 | 3,669 | 20270305 |
-| sagamihara | 11 | 89 | 20270305 |
-| saitama | 19 | 706 | 20270305 |
-| saltLakeCity | 58 | 3,843 | 20270305 |
+| sacramento | 139 | 3,669 | 20270306 |
+| sagamihara | 11 | 89 | 20270306 |
+| saitama | 19 | 706 | 20270306 |
+| saltLakeCity | 58 | 3,843 | 20270306 |
 | sanDiego | 111 | 4,803 | 20270130 |
-| sanFrancisco | 292 | 10,453 | 20270305 |
+| sanFrancisco | 292 | 10,453 | 20270306 |
 | sanJose | 63 | 3,092 | 20270110 |
-| sanJuan | 76 | 2,467 | 20270305 |
-| sapporo | 213 | 4,304 | 20270305 |
-| seattle | 193 | 8,559 | 20270305 |
-| sendai | 354 | 2,404 | 20270305 |
-| sheffield | 213 | 6,395 | 20270304 |
-| shizuoka | 19 | 417 | 20270305 |
-| southampton | 81 | 1,919 | 20270304 |
+| sanJuan | 76 | 2,467 | 20270306 |
+| sapporo | 213 | 4,304 | 20270306 |
+| seattle | 193 | 8,559 | 20270306 |
+| sendai | 354 | 2,404 | 20270306 |
+| sheffield | 213 | 6,395 | 20270305 |
+| shizuoka | 19 | 417 | 20270306 |
+| southampton | 81 | 1,919 | 20270305 |
 | stLouis | 81 | 6,348 | 20270228 |
-| stokeOnTrent | 86 | 2,620 | 20270304 |
-| swansea | 109 | 3,375 | 20270304 |
-| tampa | 77 | 6,801 | 20270305 |
-| tokyo | 293 | 6,158 | 20270305 |
-| tucson | 59 | 2,505 | 20270305 |
-| washingtonDC | 448 | 19,572 | 20270305 |
-| yokohama | 13 | 85 | 20270305 |
-| york | 85 | 2,387 | 20270304 |
+| stokeOnTrent | 86 | 2,620 | 20270305 |
+| swansea | 109 | 3,375 | 20270305 |
+| tampa | 77 | 6,801 | 20270306 |
+| tokyo | 293 | 6,158 | 20270306 |
+| tucson | 59 | 2,505 | 20270306 |
+| washingtonDC | 448 | 19,572 | 20270306 |
+| yokohama | 13 | 85 | 20270306 |
+| york | 85 | 2,387 | 20270305 |
 
 ## Known gaps
 
@@ -117,6 +117,7 @@ Dates are local to the transit city. The end date is the last included dated ser
 - Japan includes publicly reusable, identifiable boarding stops and dated services from the listed open feeds. ODPT feeds requiring registration/the provider’s redistribution terms remain excluded until access and rights are confirmed.
 - The US download catalog is based on NTD urban areas, with city selection by boarding stops. Private operators, unavailable URLs, and services without current dated calendars can be absent. UK updates can differ from printed schedules. Operator live diversions are not part of these static downloads.
 - **atlanta** — Atlanta-Region Transit Link Authority (published feed had no current service dates at review).
+- **baltimore** — Anne Arundel County (feed unavailable during latest refresh).
 - **boston** — Mission Hill Link, Inc. (registered feed unavailable); Town of Lexington (feed unavailable during latest refresh); Town of Lexington (published feed had no current service dates at review).
 - **cincinnati** — Clermont County, Ohio (published feed had no current service dates at review).
 - **fortLauderdale** — City of Coconut Creek (published feed had no current service dates at review); City of Coral Springs (published feed had no current service dates at review); City of Dania Beach (published feed had no current service dates at review); City of Deerfield Beach (published feed had no current service dates at review); City of Hallandale Beach (published feed had no current service dates at review); City of Hollywood (published feed had no current service dates at review); City of Lauderdale Lakes (published feed had no current service dates at review); City of Lauderhill (published feed had no current service dates at review); City of Margate (published feed had no current service dates at review); City of Miramar (published feed had no current service dates at review); City of Pembroke Pines (registered feed unavailable); City of Tamarac (registered feed unavailable); Town of Davie (registered feed unavailable).
@@ -159,7 +160,6 @@ Operators retain their respective rights. Raw GTFS is adapted into indexed offli
 
 ### baltimore
 
-- Anne Arundel County. [Source](<https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22>). [License](<https://www.bts.gov/national-transit-map>).
 - Baltimore County Department of Public Works Transportation. [Source](<https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22>). [License](<https://www.bts.gov/national-transit-map>).
 - City of Annapolis. [Source](<https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22>). [License](<https://www.bts.gov/national-transit-map>).
 - Maryland Transit Administration. [Source](<https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22>). [License](<https://www.bts.gov/national-transit-map>).
@@ -455,7 +455,6 @@ Operators retain their respective rights. Raw GTFS is adapted into indexed offli
 - City of Pasadena. [Source](<https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22>). [License](<https://www.bts.gov/national-transit-map>).
 - City of Redondo Beach. [Source](<https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22>). [License](<https://www.bts.gov/national-transit-map>).
 - City of Santa Monica. [Source](<https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22>). [License](<https://www.bts.gov/national-transit-map>).
-- City of West Covina. [Source](<https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22>). [License](<https://www.bts.gov/national-transit-map>).
 - City of West Hollywood. [Source](<https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22>). [License](<https://www.bts.gov/national-transit-map>).
 - Foothill Transit. [Source](<https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22>). [License](<https://www.bts.gov/national-transit-map>).
 - Long Beach Transit. [Source](<https://data.transportation.gov/Public-Transit/General-Transit-Feed-Specification-Weblinks/2u7n-ub22>). [License](<https://www.bts.gov/national-transit-map>).
